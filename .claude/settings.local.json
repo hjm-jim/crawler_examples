@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls req2/*.py req3/*.py)"
+    ]
+  }
+}
